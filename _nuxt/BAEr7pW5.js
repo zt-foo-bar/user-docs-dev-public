@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ci as e,Fr as t,Ii as n,Lr as r,Wr as i,li as a,oi as o}from"#entry";import{n as s}from"./CdoP-IiQ.js";var c=Object.assign(i({__name:`DocsContentLink`,props:{href:{},target:{}},setup(i){let c=i,l=t(()=>c.target||(/^(?:https?:)?\/\//i.test(c.href??``)?`_blank`:void 0));return(t,c)=>(o(),r(s,{href:i.href,target:n(l)},{default:e(()=>[a(t.$slots,`default`)]),_:3},8,[`href`,`target`]))}}),{__name:`DocsContentLink`});export{c as t};

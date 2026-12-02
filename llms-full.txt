@@ -1,0 +1,509 @@
+# Towerta Help Center
+
+> Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+Every page on this site is available as raw markdown: append `.md` to its
+URL or send `Accept: text/markdown`.
+
+
+# Towerta Help Center
+
+> Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+<u-page-hero>
+<template v-slot:title="">
+
+Towerta Help Center
+
+</template>
+
+<template v-slot:description="">
+
+Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/en/help/intro" variant="outline">
+
+Documentation
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/en/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+Features
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# Welcome
+
+> Get started with Towerta: sign up, install the extension and save your first web page.
+
+Get started with Towerta: sign up, install the extension and save your first web page.
+
+
+# Feature Guide
+
+> Step-by-step instructions for every Towerta feature.
+
+This guide walks through each feature by common scenario. Use the table of contents to jump to a section.
+
+## Save a whole page
+
+Open the page you want to keep, click the Towerta icon in the browser toolbar and choose **Save page**. Towerta stores the title, the source link and a readable copy of the content.
+
+## Save only a selection
+
+If you only need part of a page, highlight it first and then click the Towerta icon. Only the selected passage is added to your library.
+
+## Organize with tags
+
+Add tags while saving, then filter your library by tag to group pages that belong to the same topic.
+
+## Save from your phone
+
+In a mobile browser, open the system share sheet and choose Towerta. The page is saved to the same account.
+
+## Find what you saved
+
+The library has full-text search. Type a title, part of the text or a tag name to find the page along with the note you wrote for it.
+
+
+# Featured Features
+
+> The highlights that make Towerta stand out.
+
+The highlights that make Towerta stand out.
+
+
+# Documentation
+
+> Welcome to the Towerta help docs.
+
+Welcome to the Towerta help docs.
+
+Use the **Features** section in the navigation to browse:
+
+- **Welcome** — get started with Towerta.
+- **Feature Guide** — learn how each feature works.
+- **Featured Features** — see what makes Towerta different.
+
+
+# 织塔 帮助中心
+
+> 快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+<u-page-hero>
+<template v-slot:title="">
+
+织塔 帮助中心
+
+</template>
+
+<template v-slot:description="">
+
+快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/zh-cn/help/intro" variant="outline">
+
+帮助文档
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/zh-cn/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+功能介绍
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# 欢迎
+
+> 快速上手织塔：注册账号、安装扩展并保存你的第一个网页。
+
+快速上手织塔：注册账号、安装扩展并保存你的第一个网页。
+
+
+# 功能指南
+
+> 织塔每项功能的分步使用说明。
+
+下面按常见场景，介绍织塔每项功能的使用方式。右侧目录可以直接跳到对应小节。
+
+## 保存整个网页
+
+打开想保存的页面，点击浏览器工具栏中的织塔图标，然后选择「保存页面」。织塔会保留标题、来源链接和一份可读的正文副本。
+
+## 只保存选中内容
+
+如果只需要页面中的一段内容，先用鼠标选中它，再点击织塔图标。只有选中的部分会进入资料库。
+
+## 用标签整理
+
+保存时可以顺便添加标签，之后在资料库中按标签筛选，同一主题的页面会聚在一起。
+
+## 在手机上保存
+
+在手机浏览器中通过系统分享面板选择织塔，即可把当前页面保存到同一个账号下。
+
+## 查找保存过的内容
+
+资料库支持全文搜索。输入标题、正文片段或标签名，就能找到对应的页面和当时写下的备注。
+
+
+# 特色功能
+
+> 让织塔与众不同的亮点功能。
+
+让织塔与众不同的亮点功能。
+
+
+# 帮助文档
+
+> 欢迎使用织塔帮助文档。
+
+欢迎使用织塔帮助文档。
+
+可通过导航栏中的 **功能介绍** 浏览：
+
+- **欢迎** — 快速上手织塔。
+- **功能指南** — 了解每项功能的使用方式。
+- **特色功能** — 看看织塔有哪些与众不同之处。
+
+
+# 織塔 幫助中心
+
+> 快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+<u-page-hero>
+<template v-slot:title="">
+
+織塔 幫助中心
+
+</template>
+
+<template v-slot:description="">
+
+快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/zh-tw/help/intro" variant="outline">
+
+幫助文檔
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/zh-tw/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+功能介紹
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# 歡迎
+
+> 快速上手織塔：註冊帳號、安裝擴充功能並儲存你的第一個網頁。
+
+快速上手織塔：註冊帳號、安裝擴充功能並儲存你的第一個網頁。
+
+
+# 功能指南
+
+> 織塔每項功能的逐步使用說明。
+
+以下依常見情境介紹織塔每項功能的使用方式。右側目錄可直接跳到對應小節。
+
+## 儲存整個網頁
+
+開啟想儲存的頁面，點擊瀏覽器工具列中的織塔圖示，然後選擇「儲存頁面」。織塔會保留標題、來源連結和一份可讀的正文副本。
+
+## 只儲存選取內容
+
+如果只需要頁面中的一段內容，先用滑鼠選取它，再點擊織塔圖示。只有選取的部分會進入資料庫。
+
+## 用標籤整理
+
+儲存時可以順便新增標籤，之後在資料庫中依標籤篩選，同一主題的頁面會聚在一起。
+
+## 在手機上儲存
+
+在手機瀏覽器中透過系統分享面板選擇織塔，即可把目前頁面儲存到同一個帳號下。
+
+## 尋找儲存過的內容
+
+資料庫支援全文搜尋。輸入標題、正文片段或標籤名稱，就能找到對應的頁面和當時寫下的備註。
+
+
+# 特色功能
+
+> 讓織塔與眾不同的亮點功能。
+
+讓織塔與眾不同的亮點功能。
+
+
+# 幫助文檔
+
+> 歡迎使用織塔幫助文檔。
+
+歡迎使用織塔幫助文檔。
+
+可透過導覽列中的 **功能介紹** 瀏覽：
+
+- **歡迎** — 快速上手織塔。
+- **功能指南** — 了解每項功能的使用方式。
+- **特色功能** — 看看織塔有哪些與眾不同之處。
+
+
+# A fresh start for the Towerta Help Center
+
+> Faster pages, one search box and clearer guides — here is what changed in the new help center.
+
+The Towerta Help Center has been rebuilt from the ground up. The goal was simple: make it quicker to find an answer, whether you are installing the extension for the first time or looking up a specific feature.
+
+## What is new
+
+- **Faster pages.** Every page is pre-rendered, so guides load almost instantly.
+- **One search box.** The search bar in the header now covers the whole site.
+- **Three languages.** English, Simplified Chinese and Traditional Chinese are available from the language switcher.
+- **A cleaner layout.** Feature guides and troubleshooting articles live in the same two-level navigation.
+
+## How to get around
+
+The top navigation splits the site into two parts:
+
+1. **Features** — what Towerta can do and how to use each capability.
+2. **Documentation** — setup steps and answers to common questions.
+
+If you get lost, press the search button and type a few keywords. Results are grouped by page so you can jump straight to the section you need.
+
+> Have feedback about the new site? Use the feedback button on any guide page. Every note goes straight to the team.
+
+## What is next
+
+We will keep adding guides as the product grows. If you cannot find an answer, tell us — it probably means someone else is looking for it too.
+
+
+# Saving your first web page with Towerta
+
+> From installing the extension to finding the page again — a five-minute walkthrough.
+
+Saving a page with Towerta takes a couple of clicks. This short walkthrough covers the whole path, from signing in to finding the page later.
+
+## Before you start
+
+You need two things:
+
+- A Towerta account. Sign up on the website, it only takes a minute.
+- The browser extension for Chrome, Edge or Firefox.
+
+## Save the page you are reading
+
+1. Open a page worth keeping.
+2. Click the Towerta icon in the toolbar.
+3. Add a note if you want to remember **why** you saved it.
+4. Press **Save**.
+
+The page is now in your library, with its title, source link and a readable copy of the content.
+
+## Find it again
+
+Everything you save is searchable. Open the library and type a word you remember — the title, part of the text, or a tag you added. Results show the page and the note you wrote.
+
+> Tip: tags are the fastest way to group pages that belong to the same project.
+
+## What to try next
+
+- Highlight a paragraph before saving and only that snippet is kept.
+- Save from your phone with the mobile share sheet.
+- Pin the pages you open most often to the top of the library.
+
+That is all there is to it. Happy collecting.
+
+
+# 织塔帮助中心全新上线
+
+> 更快的页面、统一的搜索和更清晰的指南，这次更新带来了这些变化。
+
+织塔帮助中心已经整体重建。目标很简单：让你更快找到答案，无论是第一次安装扩展，还是查询某个具体功能。
+
+## 有哪些变化
+
+- **页面更快。** 所有页面均为预渲染，指南几乎瞬间加载。
+- **统一搜索。** 顶部的搜索框现在覆盖整个站点。
+- **三种语言。** 可通过语言切换器在简体中文、繁体中文和英文之间切换。
+- **更清爽的布局。** 功能介绍与常见问题归入同一套两级导航。
+
+## 如何浏览
+
+顶部导航把站点分为两部分：
+
+1. **功能介绍** —— 织塔能做什么，以及每项功能的使用方式。
+2. **帮助文档** —— 安装步骤与常见问题的解答。
+
+如果一时找不到，点开搜索按钮输入几个关键词即可。结果按页面分组，可以直接跳到需要的段落。
+
+> 对新站点有建议？任意指南页面上都有反馈按钮，每条留言都会直达团队。
+
+## 接下来
+
+随着产品迭代，我们会持续补充指南。如果你找不到某个问题的答案，欢迎告诉我们——很可能其他人也在找。
+
+
+# 用织塔保存你的第一个网页
+
+> 从安装扩展到再次找到它，五分钟走完整个流程。
+
+用织塔保存网页只需要点几下。这篇短文会完整走一遍流程，从登录到日后翻找。
+
+## 开始之前
+
+你需要准备两样东西：
+
+- 一个织塔账号。在官网注册即可，一分钟就能完成。
+- Chrome、Edge 或 Firefox 的浏览器扩展。
+
+## 保存正在浏览的页面
+
+1. 打开一个值得留存的页面。
+2. 点击工具栏中的织塔图标。
+3. 如果需要，补一句备注，记下**为什么**保存它。
+4. 点击 **保存**。
+
+页面现在已经进入你的资料库，带有标题、来源链接和一份可读的正文副本。
+
+## 再次找到它
+
+保存过的内容都可以搜索。打开资料库，输入你记得的任意字词——标题、正文片段，或你添加的标签。结果会显示页面和你写下的备注。
+
+> 小技巧：标签是把同一项目的页面归到一起最快的方式。
+
+## 接下来可以试试
+
+- 保存前选中一段文字，只会保留这段摘录。
+- 在手机上通过系统分享面板保存。
+- 把最常打开的页面置顶到资料库顶部。
+
+就这么简单，祝收藏愉快。
+
+
+# 織塔說明中心全新上線
+
+> 更快的頁面、統一的搜尋與更清楚的指南，這次更新帶來這些變化。
+
+織塔說明中心已經整體重建。目標很簡單：讓你更快找到答案，無論是第一次安裝擴充功能，還是查詢某個具體功能。
+
+## 有哪些變化
+
+- **頁面更快。** 所有頁面皆為預先渲染，指南幾乎瞬間載入。
+- **統一搜尋。** 頂部的搜尋框現在涵蓋整個站點。
+- **三種語言。** 可透過語言切換器在繁體中文、簡體中文與英文之間切換。
+- **更清爽的版面。** 功能介紹與常見問題歸入同一套兩層導覽。
+
+## 如何瀏覽
+
+頂部導覽把站點分為兩部分：
+
+1. **功能介紹** —— 織塔能做什麼，以及每項功能的使用方式。
+2. **說明文件** —— 安裝步驟與常見問題的解答。
+
+如果一時找不到，點開搜尋按鈕輸入幾個關鍵字即可。結果依頁面分組，可以直接跳到需要的段落。
+
+> 對新站點有建議？任意指南頁面上都有回饋按鈕，每則留言都會直達團隊。
+
+## 接下來
+
+隨著產品迭代，我們會持續補充指南。如果你找不到某個問題的答案，歡迎告訴我們——很可能其他人也在找。
+
+
+# 用織塔儲存你的第一個網頁
+
+> 從安裝擴充功能到再次找到它，五分鐘走完整個流程。
+
+用織塔儲存網頁只需要點幾下。這篇短文會完整走一遍流程，從登入到日後翻找。
+
+## 開始之前
+
+你需要準備兩樣東西：
+
+- 一個織塔帳號。在官網註冊即可，一分鐘就能完成。
+- Chrome、Edge 或 Firefox 的瀏覽器擴充功能。
+
+## 儲存正在瀏覽的頁面
+
+1. 開啟一個值得留存的頁面。
+2. 點擊工具列中的織塔圖示。
+3. 如果需要，補一句備註，記下**為什麼**儲存它。
+4. 點擊 **儲存**。
+
+頁面現在已經進入你的資料庫，帶有標題、來源連結和一份可讀的正文副本。
+
+## 再次找到它
+
+儲存過的內容都可以搜尋。開啟資料庫，輸入你記得的任意字詞——標題、正文片段，或你新增的標籤。結果會顯示頁面和你寫下的備註。
+
+> 小技巧：標籤是把同一專案的頁面歸在一起最快的方式。
+
+## 接下來可以試試
+
+- 儲存前選取一段文字，只會保留這段摘錄。
+- 在手機上透過系統分享面板儲存。
+- 把最常開啟的頁面置頂到資料庫頂部。
+
+就這麼簡單，祝收藏愉快。

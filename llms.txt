@@ -1,0 +1,75 @@
+# Towerta Help Center
+
+## Overview
+
+- [Towerta Help Center](https://docs.towerta.com/raw/index.md)
+
+## Documentation Sets
+
+- [Towerta Help Center](https://docs.towerta.com/llms-full.txt)
+
+## Landing En
+
+Every page below is available as raw markdown.
+
+- [Towerta Help Center](https://docs.towerta.com/raw/en.md): Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+## Docs En
+
+Every page below is available as raw markdown.
+
+- [Welcome](https://docs.towerta.com/raw/en/features/welcome.md): Get started with Towerta: sign up, install the extension and save your first web page.
+- [Feature Guide](https://docs.towerta.com/raw/en/features/feature-guide.md): Step-by-step instructions for every Towerta feature.
+- [Featured Features](https://docs.towerta.com/raw/en/features/featured.md): The highlights that make Towerta stand out.
+- [Documentation](https://docs.towerta.com/raw/en/help/intro.md): Welcome to the Towerta help docs.
+
+## Landing Zh Cn
+
+Every page below is available as raw markdown.
+
+- [织塔 帮助中心](https://docs.towerta.com/raw/zh-cn.md): 快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+## Docs Zh Cn
+
+Every page below is available as raw markdown.
+
+- [欢迎](https://docs.towerta.com/raw/zh-cn/features/welcome.md): 快速上手织塔：注册账号、安装扩展并保存你的第一个网页。
+- [功能指南](https://docs.towerta.com/raw/zh-cn/features/feature-guide.md): 织塔每项功能的分步使用说明。
+- [特色功能](https://docs.towerta.com/raw/zh-cn/features/featured.md): 让织塔与众不同的亮点功能。
+- [帮助文档](https://docs.towerta.com/raw/zh-cn/help/intro.md): 欢迎使用织塔帮助文档。
+
+## Landing Zh Tw
+
+Every page below is available as raw markdown.
+
+- [織塔 幫助中心](https://docs.towerta.com/raw/zh-tw.md): 快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+## Docs Zh Tw
+
+Every page below is available as raw markdown.
+
+- [歡迎](https://docs.towerta.com/raw/zh-tw/features/welcome.md): 快速上手織塔：註冊帳號、安裝擴充功能並儲存你的第一個網頁。
+- [功能指南](https://docs.towerta.com/raw/zh-tw/features/feature-guide.md): 織塔每項功能的逐步使用說明。
+- [特色功能](https://docs.towerta.com/raw/zh-tw/features/featured.md): 讓織塔與眾不同的亮點功能。
+- [幫助文檔](https://docs.towerta.com/raw/zh-tw/help/intro.md): 歡迎使用織塔幫助文檔。
+
+## Blog En
+
+Every page below is available as raw markdown.
+
+- [A fresh start for the Towerta Help Center](https://docs.towerta.com/raw/en/blog/help-center-launch.md): Faster pages, one search box and clearer guides — here is what changed in the new help center.
+- [Saving your first web page with Towerta](https://docs.towerta.com/raw/en/blog/save-your-first-page.md): From installing the extension to finding the page again — a five-minute walkthrough.
+
+## Blog Zh Cn
+
+Every page below is available as raw markdown.
+
+- [织塔帮助中心全新上线](https://docs.towerta.com/raw/zh-cn/blog/help-center-launch.md): 更快的页面、统一的搜索和更清晰的指南，这次更新带来了这些变化。
+- [用织塔保存你的第一个网页](https://docs.towerta.com/raw/zh-cn/blog/save-your-first-page.md): 从安装扩展到再次找到它，五分钟走完整个流程。
+
+## Blog Zh Tw
+
+Every page below is available as raw markdown.
+
+- [織塔說明中心全新上線](https://docs.towerta.com/raw/zh-tw/blog/help-center-launch.md): 更快的頁面、統一的搜尋與更清楚的指南，這次更新帶來這些變化。
+- [用織塔儲存你的第一個網頁](https://docs.towerta.com/raw/zh-tw/blog/save-your-first-page.md): 從安裝擴充功能到再次找到它，五分鐘走完整個流程。
