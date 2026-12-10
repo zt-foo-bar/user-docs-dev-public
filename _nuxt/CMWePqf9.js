@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Br as e,Ei as t,Rr as n,fi as r,li as i,qr as a,zi as o}from"#entry";import{n as s}from"./Bo8NZ9rP.js";var c=Object.assign(a({__name:`DocsContentLink`,props:{href:{},target:{}},setup(a){let c=a,l=n(()=>c.target||(/^(?:https?:)?\/\//i.test(c.href??``)?`_blank`:void 0));return(n,c)=>(i(),e(s,{href:a.href,target:o(l)},{default:t(()=>[r(n.$slots,`default`)]),_:3},8,[`href`,`target`]))}}),{__name:`DocsContentLink`});export{c as t};

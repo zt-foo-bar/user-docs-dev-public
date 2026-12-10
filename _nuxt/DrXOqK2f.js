@@ -1,0 +1,1 @@
+import{Hr as e,J as t,fi as n,li as r,qr as i,zi as a}from"#entry";var o=[`href`],s=Object.assign(i({__name:`WebAppLink`,setup(i){let{spaceUrl:s}=t();return(t,i)=>(r(),e(`a`,{href:a(s),target:`_blank`,rel:`noopener noreferrer`,class:`text-primary underline underline-offset-2 hover:no-underline`},[n(t.$slots,`default`)],8,o))}}),{__name:`WebAppLink`});export{s as default};

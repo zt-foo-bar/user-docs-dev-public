@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Br as e,D as t,Ei as n,Gr as r,Rr as i,Vr as a,fi as o,li as s,qr as c,yr as l,zi as u}from"#entry";import{t as d}from"./BPaSM4Be.js";import{t as f}from"./BsLDojzD.js";var p=c({__name:`default`,setup(c){let p=l(),m=i(()=>p.path.split(`/`).filter(Boolean).length<=1);return(i,c)=>(s(),e(d,{class:`flex-1 min-h-auto`},{default:n(()=>[u(m)?(s(),e(t,{key:0},{default:n(()=>[r(f,{"show-navigation":!1})]),_:1})):a(``,!0),o(i.$slots,`default`)]),_:3}))}});export{p as default};

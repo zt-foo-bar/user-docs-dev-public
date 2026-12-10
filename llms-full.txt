@@ -1,0 +1,953 @@
+# Towerta Help Center
+
+> Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+Every page on this site is available as raw markdown: append `.md` to its
+URL or send `Accept: text/markdown`.
+
+
+# Towerta Help Center
+
+> Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+<u-page-hero>
+<template v-slot:title="">
+
+Towerta Help Center
+
+</template>
+
+<template v-slot:description="">
+
+Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/en/help/intro" variant="outline">
+
+Documentation
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/en/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+Features
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# Getting Started
+
+> Create your Towerta account and write your first note on the web app.
+
+## What is Towerta
+
+Towerta is a personal knowledge network. Notes, todos, contacts and account books are stored as nodes inside spaces, linked to each other to form a network that belongs to you.
+
+## Available platforms
+
+- **Web app**: open <web-app-link>
+
+the web app
+
+</web-app-link>
+
+ in any browser, no installation required. It is the only generally available client right now.
+- **Desktop and mobile apps**: in development and will be listed on the [download page](https://towerta.com/download) once released.
+
+## Sign up and sign in
+
+1. Open the web app and choose "Sign up" on the sign-in page.
+2. Pick a username and password. Passwords must be 8–14 characters and include at least two of: letters, digits, symbols.
+3. You are signed in automatically after registering. Use the same account next time.
+
+> Self-service password recovery is not available yet.
+
+## Five-minute setup
+
+1. Open "Spaces" and create a space, for example "Work".
+2. Go to "My notes", create a note and start typing. Edits are saved automatically.
+3. Add a todo in "My todos" with a priority and due date.
+4. Open "Settings → Profile" and confirm the time zone matches your location so dates display correctly.
+
+## Next steps
+
+- [Feature guide](https://docs.towerta.com/en/features/feature-guide): how spaces, notes, todos and other features work.
+- [Highlights](https://docs.towerta.com/en/features/featured): the ideas behind Towerta and tips for using it.
+- [FAQ](https://docs.towerta.com/en/help/faq): sync, revisions and account questions.
+
+
+# Feature Guide
+
+> How to use spaces, notes, todos, contacts, account books and the open platform.
+
+## Spaces: keep content separated
+
+A space is the basic container for content. Every note, todo, contact and account book belongs to a space, and lists only show items from the currently selected space.
+
+- Create and rename spaces in "Spaces".
+- Pick a space when creating content — items cannot be saved without one.
+- A default space exists as a fallback. Before regular use, split content by purpose, e.g. "Work", "Reading", "Life".
+
+## Notes
+
+- The editor is block-based rich text with headings, lists, quotes, code blocks and images.
+- Edits autosave on the edit page. If a save fails, the editor tells you and you can keep editing once the connection recovers.
+- Every save creates a new revision. Open "Revision history" on a note to see past revisions, conflict copies and deletions.
+- If the same note is edited in two places, the later submitter gets a version conflict warning instead of silently overwriting the other side.
+
+## Todos
+
+- Each todo has a title, description, status, priority (low / medium / high) and due time.
+- Statuses are pending, completed and canceled; the list can be filtered by status and keyword.
+- With a due time set, the server maintains the reminder time; real-time push is not guaranteed on the client.
+
+## Contacts
+
+- Record name, phone, email, company, job title and notes.
+- Each contact can carry custom fields for details a business card does not cover.
+- Contacts are isolated by space as well.
+
+## Account books
+
+- The current version provides account book management: create books for different purposes and tag each with a space.
+- Transaction entries and statistics will arrive in a later release.
+
+## Cross-device and sync
+
+- Web app data is stored on the server, so signing in on another device shows the same content.
+- Edits are revision-based: the server checks the revision on submit and keeps conflicting versions as conflict copies instead of discarding either side.
+- The desktop app will support offline editing and conflict resolution; this page will be updated when it ships.
+
+## Settings
+
+- **Profile**: view username and nickname, change the preferred time zone.
+- **Account security**: see signed-in devices and sign out one or all other devices remotely.
+- **Preferences**: switch light / dark theme and interface language.
+- **Open platform**: create API keys and review call logs.
+
+## Not available yet
+
+Knowledge graph, AI assistant, habit tracking, weight tracking and the editing workspace are planned. Their entries currently show "under development".
+
+
+# Highlights
+
+> Node-based organization, revision protection, space isolation and open APIs.
+
+## Everything is a node
+
+In Towerta, notes, todos, contacts and account books are the same kind of thing: nodes that can be referenced and linked. Capture first, organize later — structure grows with your content.
+
+## Revision protection
+
+- Every save leaves a revision behind; history is always available.
+- Editing on two sides never silently overwrites: the later submitter gets a conflict warning and both versions are kept.
+- Deletions are recorded in revision history as well.
+
+## Isolation by space
+
+A space is not a folder but an independent context. Use separate spaces for work, reading and family; lists, filters and searches stay inside the current space so information does not mix.
+
+## Your data belongs to you
+
+- Web app data is stored on the server and accessed only through your account.
+- You can delete your content; we do not sell or share your personal data with third parties.
+- Switching accounts clears the local mirror so the previous account's data cannot leak.
+
+## Open platform
+
+Need to connect Towerta to your own tools? Create an API key under "Settings → Open platform" to access your data through a unified API, with call logs on the same page. See the [open platform docs](https://open.spidermemos.com).
+
+## Usage tips
+
+- Turn scattered thoughts into notes at the end of each day, then sort them into spaces over the weekend.
+- Keep only three to five real todos at a time; turn the rest into notes.
+- Open "Revision history" on long-lived notes now and then to make sure no conflict copies are left behind.
+
+
+# Documentation
+
+> Find Towerta guides and answers quickly.
+
+Welcome to Towerta. The docs are organized as "get started → daily use → troubleshooting". When something goes wrong, check the FAQ first.
+
+## Where to start
+
+- [Getting started](https://docs.towerta.com/en/features/welcome): sign up, create a space, write your first note.
+- [Feature guide](https://docs.towerta.com/en/features/feature-guide): spaces, notes, todos, contacts, account books and the open platform.
+- [Highlights](https://docs.towerta.com/en/features/featured): how Towerta is organized and tips for using it.
+
+## When you are stuck
+
+- [FAQ](https://docs.towerta.com/en/help/faq): sync, revision conflicts, account and device questions.
+- If that does not help, note the page, time and steps that led to the problem so you can report it precisely.
+
+> These docs are updated along with the product. The actual interface is the source of truth; features that are not live yet are marked on the relevant pages.
+
+
+# FAQ
+
+> Common questions about accounts, sync, revision conflicts and data.
+
+## Account and sign-in
+
+**The username is taken when I sign up.**
+Usernames are globally unique; pick another one. You are signed in automatically after registering.
+
+**What are the password requirements?**
+8–14 characters, letters, digits and common symbols only, with at least two character classes (e.g. letters + digits). No spaces or non-ASCII characters.
+
+**I forgot my password.**
+Self-service recovery is not available in the current version; keep your password safe.
+
+**I cannot see my previous content after signing in.**
+Content is isolated by space. Check the current space at the top and switch to the right one; the same applies to contacts, todos and account books.
+
+## Sync and revisions
+
+**Do I need to save manually on the web app?**
+The edit page autosaves. If saving fails, the editor shows a warning and you can continue once the connection recovers.
+
+**What does "version conflict" mean?**
+The same item was edited in two places. The later submitter is warned, and conflicting versions are kept as conflict copies visible under "Revision history" — neither side is silently overwritten.
+
+**Can revision history restore an old version?**
+The current version shows the time and summary of each revision but cannot restore past content. Keep separate backups for important content.
+
+**Another device does not show my latest edits.**
+Make sure both devices use the same account and the same space, then reload. The web app reads and writes server data directly, so a reload normally shows the latest state.
+
+## Devices and security
+
+**What is the device list under "Account security"?**
+All active sessions of your account, with the current device marked. You can sign out a single device or all other devices remotely — useful after using a shared computer.
+
+**Does signing out delete my data?**
+No. Signing out only clears the current session. Switching accounts clears the local mirror so the previous account's data cannot be read.
+
+## Other
+
+**When will the desktop and mobile apps be available?**
+They are in development and will be announced on the [download page](https://towerta.com/download). Features will match the web app.
+
+**Where are the knowledge graph and AI assistant?**
+They are planned; the entries currently show "under development".
+
+**How do I integrate with Towerta data?**
+Create an API key under "Settings → Open platform" and use the unified API; see the [open platform docs](https://open.spidermemos.com).
+
+
+# 织塔 帮助中心
+
+> 快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+<u-page-hero>
+<template v-slot:title="">
+
+织塔 帮助中心
+
+</template>
+
+<template v-slot:description="">
+
+快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/zh-cn/help/intro" variant="outline">
+
+帮助文档
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/zh-cn/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+功能介绍
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# 快速开始
+
+> 注册织塔账号，在网页版创建第一个空间与第一条笔记。
+
+## 织塔是什么
+
+织塔是一款个人知识网络工具。笔记、待办、联系人和账本都以节点的形式保存在空间里，彼此关联，构成属于你自己的知识网络。
+
+## 当前可用的平台
+
+- **网页版**：在浏览器中打开 <web-app-link>
+
+网页版
+
+</web-app-link>
+
+，无需安装。这是目前唯一正式可用的客户端。
+- **桌面端与移动端**：正在开发中，上线后会出现在[下载页](https://towerta.com/download)。
+
+## 注册与登录
+
+1. 直接访问网页版，在登录页选择「去注册」。
+2. 设置用户名和密码。密码要求 8–14 位，且至少包含字母、数字、符号中的两种。
+3. 注册成功后会自动登录，下次访问使用同一账号登录即可。
+
+> 当前版本暂不支持自助找回密码。
+
+## 五分钟上手
+
+1. 打开「空间」页面，新建一个空间，例如「工作」。
+2. 进入「我的笔记」，新建笔记并写下第一段内容，编辑时自动保存。
+3. 在「我的待办」中添加一条待办，设置优先级与截止日期。
+4. 打开「个人设置 → 个人信息」，确认时区与所在地区一致，日期显示才准确。
+
+## 接下来
+
+- [功能指南](https://docs.towerta.com/zh-cn/features/feature-guide)：逐项了解空间、笔记、待办等功能。
+- [特色功能](https://docs.towerta.com/zh-cn/features/featured)：了解织塔的设计理念与使用建议。
+- [常见问题](https://docs.towerta.com/zh-cn/help/faq)：同步、修订与账号相关的解答。
+
+
+# 功能指南
+
+> 空间、笔记、待办、联系人、账本与开放平台的使用说明。
+
+## 空间：给内容分门别类
+
+空间是内容的基本容器。每条笔记、待办、联系人和账本都归属某个空间，切换空间后，列表只显示该空间的内容。
+
+- 在「空间管理」中新建、重命名空间。
+- 新建内容时记得选择空间，否则无法保存。
+- 默认空间用于兜底，正式使用前建议按用途拆分，例如「工作」「阅读」「生活」。
+
+## 笔记
+
+- 编辑器为块式富文本，支持标题、列表、引用、代码块与图片等常见排版。
+- 编辑页会自动保存；保存状态异常时编辑器会提示，网络恢复后可继续编辑。
+- 每次保存都会生成新的修订版本。在笔记详情页点击「修订历史」可以查看历史版本、冲突副本与删除记录。
+- 同一篇笔记在两处同时修改时，后提交的一方会收到版本冲突提示，避免静默覆盖。
+
+## 待办
+
+- 每条待办包含标题、描述、状态、优先级（低 / 中 / 高）与截止时间。
+- 状态分为待完成、已完成、已取消，列表可按状态与关键词筛选。
+- 设置截止时间后，服务端会据此维护提醒时间；客户端不保证实时推送。
+
+## 联系人
+
+- 记录姓名、电话、邮箱、公司、职位与备注。
+- 每张联系人卡片可添加自定义字段，用来保存名片上没有的信息。
+- 联系人同样按空间隔离。
+
+## 账本
+
+- 当前版本提供账本管理：为不同用途建立多个账本，并标注所属空间。
+- 记账明细与统计会在后续版本提供。
+
+## 跨端与同步
+
+- 网页版的数据直接保存在服务端，换一台设备登录即可看到。
+- 编辑以修订号为基础：提交时服务端校验修订，冲突时以「冲突副本」形式保留，不会直接丢弃任何一方的内容。
+- 桌面端将支持离线编辑与冲突解决，上线后本页会补充具体说明。
+
+## 个人设置
+
+- **个人信息**：查看用户名与昵称，修改偏好时区。
+- **账号安全**：查看当前登录的设备，可远程退出单台或其他全部设备。
+- **偏好设置**：切换浅色 / 深色主题与界面语言。
+- **开放平台**：创建 API Key，查看调用日志。
+
+## 尚未提供的功能
+
+知识图谱、AI 助手、习惯追踪、体重记录与「编辑工作台」已在规划中，对应入口目前显示「功能开发中」。
+
+
+# 特色功能
+
+> 节点式组织、修订保护、按空间隔离与开放接口。
+
+## 一切皆节点
+
+在织塔里，笔记、待办、联系人、账本都是同一种东西——可被引用、可被连接的节点。先记录，再整理，结构会随着内容自然生长。
+
+## 修订保护，不怕误操作
+
+- 每次保存都会留下修订记录，历史版本随时可查。
+- 两端同时修改不会静默覆盖：后提交的一方会得到冲突提示，两边的版本都保留下来。
+- 删除操作同样会记录在修订历史中，便于回溯。
+
+## 按空间隔离
+
+空间不是文件夹，而是彼此独立的上下文。工作、阅读、家庭各用一个空间，列表、筛选与搜索都只在当前空间内进行，避免信息互相干扰。
+
+## 数据属于你
+
+- 网页版的数据保存在服务端，按账号授权访问。
+- 你可以删除自己的内容，我们不会向第三方出售或共享你的个人数据。
+- 换号登录会清空本地镜像，避免读到上一个账号的数据。
+
+## 开放平台
+
+需要把织塔接入自己的工具？在「个人设置 → 开放平台」创建 API Key，即可通过统一接口访问你的数据，调用记录可在同一页面查看。详见[开放平台文档](https://open.spidermemos.com)。
+
+## 使用建议
+
+- 每天结束时把零散想法记成笔记，周末再归类到合适的空间。
+- 待办只保留真正要做的三到五条，其余转为笔记保存。
+- 定期打开「修订历史」检查长期维护的笔记，确认没有冲突副本遗留。
+
+
+# 帮助文档
+
+> 快速找到织塔的使用说明与问题解答。
+
+欢迎使用织塔。这里按「上手 → 使用 → 排障」的顺序组织文档，遇到问题建议先看常见问题。
+
+## 从哪里开始
+
+- [快速开始](https://docs.towerta.com/zh-cn/features/welcome)：注册账号、创建空间、写下第一条笔记。
+- [功能指南](https://docs.towerta.com/zh-cn/features/feature-guide)：空间、笔记、待办、联系人、账本与开放平台逐项说明。
+- [特色功能](https://docs.towerta.com/zh-cn/features/featured)：了解织塔的组织方式与使用建议。
+
+## 遇到问题
+
+- [常见问题](https://docs.towerta.com/zh-cn/help/faq)：同步、修订冲突、账号与设备相关的解答。
+- 如果问题仍未解决，请记录出现问题时的页面、时间与操作步骤，便于反馈时快速定位。
+
+> 本文档随产品同步更新。功能入口以你使用时的实际界面为准，尚未上线的功能会在对应页面注明。
+
+
+# 常见问题
+
+> 账号、同步、修订冲突与数据相关的常见疑问。
+
+## 账号与登录
+
+**注册时提示用户名已被占用？**
+用户名全局唯一，换一个即可。注册成功后会自动登录。
+
+**密码有什么要求？**
+8–14 位，仅限字母、数字与常见符号，且至少包含两类字符（如字母 + 数字）。不允许空格与中文。
+
+**忘记密码怎么办？**
+当前版本暂不支持自助找回，请先保管好密码。
+
+**登录后为什么看不到以前的内容？**
+内容按空间隔离。先确认顶部的当前空间，再切换到对应空间查看；联系人、待办与账本列表同样如此。
+
+## 同步与修订
+
+**网页版需要手动保存吗？**
+编辑页会自动保存。保存失败时编辑器会给出提示，网络恢复后可继续编辑。
+
+**提示「版本冲突」是什么意思？**
+同一篇内容在两个地方被修改，后提交的一方会得到提示。冲突版本会作为「冲突副本」保留，在笔记详情页的「修订历史」中可以看到，不会静默覆盖任何一方。
+
+**修订历史可以恢复旧版本吗？**
+当前版本支持查看每个修订的时间与摘要，尚不支持恢复历史内容。重要内容建议另行备份。
+
+**在另一台设备上看不到刚改的内容？**
+先确认两边登录的是同一账号、同一空间，再刷新页面。网页版直接读写服务端数据，正常情况下刷新即可看到最新内容。
+
+## 设备与安全
+
+**「账号安全」里的设备列表是什么？**
+当前账号所有活跃会话，当前设备会被标记。可以让单台设备或全部其他设备远程退出登录，适合在公共电脑上使用后清理。
+
+**退出登录会删除数据吗？**
+不会。退出只清除当前的登录状态；换号登录时本地镜像会被清空，避免读到上一个账号的数据。
+
+## 其他
+
+**桌面端和手机 App 什么时候上线？**
+正在开发中。上线后会在[下载页](https://towerta.com/download)公布，功能与网页版保持一致。
+
+**知识图谱、AI 助手等功能在哪里？**
+这些功能已在规划中，入口暂时显示「功能开发中」。
+
+**如何接入织塔的数据？**
+在「个人设置 → 开放平台」创建 API Key，通过统一接口访问；接口说明见[开放平台文档](https://open.spidermemos.com)。
+
+
+# 織塔 幫助中心
+
+> 快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+<u-page-hero>
+<template v-slot:title="">
+
+織塔 幫助中心
+
+</template>
+
+<template v-slot:description="">
+
+快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+</template>
+
+<template v-slot:links="">
+<u-button color="neutral" size="xl" to="https://docs.towerta.com/zh-tw/help/intro" variant="outline">
+
+幫助文檔
+
+</u-button>
+
+<u-button color="primary" size="xl" to="https://docs.towerta.com/zh-tw/features/welcome" trailing-icon="i-lucide-arrow-right">
+
+功能介紹
+
+</u-button>
+</template>
+</u-page-hero>
+
+## Resources for Agents
+
+- [API catalog: every service document this site publishes](https://docs.towerta.com/.well-known/api-catalog)
+- [Sitemap (XML)](https://docs.towerta.com/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://docs.towerta.com/sitemap.md)
+- [MCP server card: MCP endpoint at https://docs.towerta.com/mcp](https://docs.towerta.com/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://docs.towerta.com/mcp)
+- [llms.txt: index of the documentation for LLMs](https://docs.towerta.com/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://docs.towerta.com/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://docs.towerta.com/openapi.json)
+
+
+# 快速開始
+
+> 註冊織塔帳號，在網頁版建立第一個空間與第一篇筆記。
+
+## 織塔是什麼
+
+織塔是一款個人知識網路工具。筆記、待辦、聯絡人與帳本都以節點的形式保存在空間裡，彼此關聯，構成屬於你自己的知識網路。
+
+## 目前可用的平台
+
+- **網頁版**：在瀏覽器中開啟 <web-app-link>
+
+網頁版
+
+</web-app-link>
+
+，無需安裝。這是目前唯一正式可用的客戶端。
+- **桌面端與行動端**：正在開發中，上線後會出現在[下載頁](https://towerta.com/download)。
+
+## 註冊與登入
+
+1. 直接存取網頁版，在登入頁選擇「去註冊」。
+2. 設定使用者名稱和密碼。密碼要求 8–14 位，且至少包含字母、數字、符號中的兩種。
+3. 註冊成功後會自動登入，下次存取使用同一帳號登入即可。
+
+> 目前版本暫不支援自助找回密碼。
+
+## 五分鐘上手
+
+1. 開啟「空間」頁面，建立一個空間，例如「工作」。
+2. 進入「我的筆記」，建立筆記並寫下第一段內容，編輯時自動儲存。
+3. 在「我的待辦」中新增一條待辦，設定優先級與截止日期。
+4. 開啟「個人設定 → 個人資訊」，確認時區與所在地區一致，日期顯示才準確。
+
+## 接下來
+
+- [功能指南](https://docs.towerta.com/zh-tw/features/feature-guide)：逐項了解空間、筆記、待辦等功能。
+- [特色功能](https://docs.towerta.com/zh-tw/features/featured)：了解織塔的設計理念與使用建議。
+- [常見問題](https://docs.towerta.com/zh-tw/help/faq)：同步、修訂與帳號相關的解答。
+
+
+# 功能指南
+
+> 空間、筆記、待辦、聯絡人、帳本與開放平台的使用說明。
+
+## 空間：給內容分門別類
+
+空間是內容的基本容器。每篇筆記、待辦、聯絡人與帳本都歸屬某個空間，切換空間後，清單只顯示該空間的內容。
+
+- 在「空間管理」中建立、重新命名空間。
+- 建立內容時記得選擇空間，否則無法儲存。
+- 預設空間用於兜底，正式使用前建議按用途拆分，例如「工作」「閱讀」「生活」。
+
+## 筆記
+
+- 編輯器為區塊式富文字，支援標題、清單、引用、程式碼區塊與圖片等常見排版。
+- 編輯頁會自動儲存；儲存狀態異常時編輯器會提示，網路恢復後可繼續編輯。
+- 每次儲存都會產生新的修訂版本。在筆記詳情頁點擊「修訂歷史」可以查看歷史版本、衝突副本與刪除記錄。
+- 同一篇筆記在兩處同時修改時，後提交的一方會收到版本衝突提示，避免靜默覆蓋。
+
+## 待辦
+
+- 每條待辦包含標題、描述、狀態、優先級（低 / 中 / 高）與截止時間。
+- 狀態分為待完成、已完成、已取消，清單可按狀態與關鍵字篩選。
+- 設定截止時間後，服務端會據此維護提醒時間；客戶端不保證即時推送。
+
+## 聯絡人
+
+- 記錄姓名、電話、電子郵件、公司、職位與備註。
+- 每張聯絡人卡片可新增自訂欄位，用來儲存名片上沒有的資訊。
+- 聯絡人同樣按空間隔離。
+
+## 帳本
+
+- 目前版本提供帳本管理：為不同用途建立多個帳本，並標註所屬空間。
+- 記帳明細與統計會在後續版本提供。
+
+## 跨端與同步
+
+- 網頁版的資料直接保存在服務端，換一台裝置登入即可看到。
+- 編輯以修訂號為基礎：提交時服務端校驗修訂，衝突時以「衝突副本」形式保留，不會直接捨棄任何一方的內容。
+- 桌面端將支援離線編輯與衝突解決，上線後本頁會補充具體說明。
+
+## 個人設定
+
+- **個人資訊**：查看使用者名稱與暱稱，修改偏好時區。
+- **帳號安全**：查看目前登入的裝置，可遠端登出單台或其他全部裝置。
+- **偏好設定**：切換淺色 / 深色主題與介面語言。
+- **開放平台**：建立 API Key，查看呼叫日誌。
+
+## 尚未提供的功能
+
+知識圖譜、AI 助手、習慣追蹤、體重記錄與「編輯工作台」已在規劃中，對應入口目前顯示「功能開發中」。
+
+
+# 特色功能
+
+> 節點式組織、修訂保護、按空間隔離與開放介面。
+
+## 一切皆節點
+
+在織塔裡，筆記、待辦、聯絡人、帳本都是同一種東西——可被引用、可被連接的節點。先記錄，再整理，結構會隨著內容自然生長。
+
+## 修訂保護，不怕誤操作
+
+- 每次儲存都會留下修訂記錄，歷史版本隨時可查。
+- 兩端同時修改不會靜默覆蓋：後提交的一方會得到衝突提示，兩邊的版本都保留下來。
+- 刪除操作同樣會記錄在修訂歷史中，便於回溯。
+
+## 按空間隔離
+
+空間不是資料夾，而是彼此獨立的上下文。工作、閱讀、家庭各用一個空間，清單、篩選與搜尋都只在目前空間內進行，避免資訊互相干擾。
+
+## 資料屬於你
+
+- 網頁版的資料保存在服務端，按帳號授權存取。
+- 你可以刪除自己的內容，我們不會向第三方出售或分享你的個人資料。
+- 換號登入會清空本機鏡像，避免讀到上一個帳號的資料。
+
+## 開放平台
+
+需要把織塔接入自己的工具？在「個人設定 → 開放平台」建立 API Key，即可透過統一介面存取你的資料，呼叫記錄可在同一頁面查看。詳見[開放平台文件](https://open.spidermemos.com)。
+
+## 使用建議
+
+- 每天結束時把零散想法記成筆記，週末再歸類到合適的空間。
+- 待辦只保留真正要做的三到五條，其餘轉為筆記保存。
+- 定期開啟「修訂歷史」檢查長期維護的筆記，確認沒有衝突副本遺留。
+
+
+# 幫助文檔
+
+> 快速找到織塔的使用說明與問題解答。
+
+歡迎使用織塔。這裡按「上手 → 使用 → 排障」的順序組織文檔，遇到問題建議先看常見問題。
+
+## 從哪裡開始
+
+- [快速開始](https://docs.towerta.com/zh-tw/features/welcome)：註冊帳號、建立空間、寫下第一篇筆記。
+- [功能指南](https://docs.towerta.com/zh-tw/features/feature-guide)：空間、筆記、待辦、聯絡人、帳本與開放平台逐項說明。
+- [特色功能](https://docs.towerta.com/zh-tw/features/featured)：了解織塔的組織方式與使用建議。
+
+## 遇到問題
+
+- [常見問題](https://docs.towerta.com/zh-tw/help/faq)：同步、修訂衝突、帳號與裝置相關的解答。
+- 如果問題仍未解決，請記錄出現問題時的頁面、時間與操作步驟，便於回饋時快速定位。
+
+> 本文檔隨產品同步更新。功能入口以你使用時的實際介面為準，尚未上線的功能會在對應頁面註明。
+
+
+# 常見問題
+
+> 帳號、同步、修訂衝突與資料相關的常見疑問。
+
+## 帳號與登入
+
+**註冊時提示使用者名稱已被占用？**
+使用者名稱全域唯一，換一個即可。註冊成功後會自動登入。
+
+**密碼有什麼要求？**
+8–14 位，僅限字母、數字與常見符號，且至少包含兩類字元（如字母 + 數字）。不允許空格與中文。
+
+**忘記密碼怎麼辦？**
+目前版本暫不支援自助找回，請先保管好密碼。
+
+**登入後為什麼看不到以前的內容？**
+內容按空間隔離。先確認頂部的目前空間，再切換到對應空間查看；聯絡人、待辦與帳本清單同樣如此。
+
+## 同步與修訂
+
+**網頁版需要手動儲存嗎？**
+編輯頁會自動儲存。儲存失敗時編輯器會給出提示，網路恢復後可繼續編輯。
+
+**提示「版本衝突」是什麼意思？**
+同一篇內容在兩個地方被修改，後提交的一方會得到提示。衝突版本會作為「衝突副本」保留，在筆記詳情頁的「修訂歷史」中可以看到，不會靜默覆蓋任何一方。
+
+**修訂歷史可以恢復舊版本嗎？**
+目前版本支援查看每個修訂的時間與摘要，尚不支援恢復歷史內容。重要內容建議另行備份。
+
+**在另一台裝置上看不到剛改的內容？**
+先確認兩邊登入的是同一帳號、同一空間，再重新整理頁面。網頁版直接讀寫服務端資料，正常情況下重新整理即可看到最新內容。
+
+## 裝置與安全
+
+**「帳號安全」裡的裝置清單是什麼？**
+目前帳號所有活躍工作階段，目前裝置會被標記。可以讓單台裝置或全部其他裝置遠端登出，適合在公用電腦上使用後清理。
+
+**登出會刪除資料嗎？**
+不會。登出只清除目前的登入狀態；換號登入時本機鏡像會被清空，避免讀到上一個帳號的資料。
+
+## 其他
+
+**桌面端和手機 App 什麼時候上線？**
+正在開發中。上線後會在[下載頁](https://towerta.com/download)公布，功能與網頁版保持一致。
+
+**知識圖譜、AI 助手等功能在哪裡？**
+這些功能已在規劃中，入口暫時顯示「功能開發中」。
+
+**如何接入織塔的資料？**
+在「個人設定 → 開放平台」建立 API Key，透過統一介面存取；介面說明見[開放平台文件](https://open.spidermemos.com)。
+
+
+# A fresh start for the Towerta Help Center
+
+> Faster pages, one search box and clearer guides — here is what changed in the new help center.
+
+The Towerta Help Center has been rebuilt from the ground up. The goal was simple: make it quicker to find an answer, whether you are installing the extension for the first time or looking up a specific feature.
+
+## What is new
+
+- **Faster pages.** Every page is pre-rendered, so guides load almost instantly.
+- **One search box.** The search bar in the header now covers the whole site.
+- **Three languages.** English, Simplified Chinese and Traditional Chinese are available from the language switcher.
+- **A cleaner layout.** Feature guides and troubleshooting articles live in the same two-level navigation.
+
+## How to get around
+
+The top navigation splits the site into two parts:
+
+1. **Features** — what Towerta can do and how to use each capability.
+2. **Documentation** — setup steps and answers to common questions.
+
+If you get lost, press the search button and type a few keywords. Results are grouped by page so you can jump straight to the section you need.
+
+> Have feedback about the new site? Use the feedback button on any guide page. Every note goes straight to the team.
+
+## What is next
+
+We will keep adding guides as the product grows. If you cannot find an answer, tell us — it probably means someone else is looking for it too.
+
+
+# Saving your first web page with Towerta
+
+> From installing the extension to finding the page again — a five-minute walkthrough.
+
+Saving a page with Towerta takes a couple of clicks. This short walkthrough covers the whole path, from signing in to finding the page later.
+
+## Before you start
+
+You need two things:
+
+- A Towerta account. Sign up on the website, it only takes a minute.
+- The browser extension for Chrome, Edge or Firefox.
+
+## Save the page you are reading
+
+1. Open a page worth keeping.
+2. Click the Towerta icon in the toolbar.
+3. Add a note if you want to remember **why** you saved it.
+4. Press **Save**.
+
+The page is now in your library, with its title, source link and a readable copy of the content.
+
+## Find it again
+
+Everything you save is searchable. Open the library and type a word you remember — the title, part of the text, or a tag you added. Results show the page and the note you wrote.
+
+> Tip: tags are the fastest way to group pages that belong to the same project.
+
+## What to try next
+
+- Highlight a paragraph before saving and only that snippet is kept.
+- Save from your phone with the mobile share sheet.
+- Pin the pages you open most often to the top of the library.
+
+That is all there is to it. Happy collecting.
+
+
+# 织塔帮助中心全新上线
+
+> 更快的页面、统一的搜索和更清晰的指南，这次更新带来了这些变化。
+
+织塔帮助中心已经整体重建。目标很简单：让你更快找到答案，无论是第一次安装扩展，还是查询某个具体功能。
+
+## 有哪些变化
+
+- **页面更快。** 所有页面均为预渲染，指南几乎瞬间加载。
+- **统一搜索。** 顶部的搜索框现在覆盖整个站点。
+- **三种语言。** 可通过语言切换器在简体中文、繁体中文和英文之间切换。
+- **更清爽的布局。** 功能介绍与常见问题归入同一套两级导航。
+
+## 如何浏览
+
+顶部导航把站点分为两部分：
+
+1. **功能介绍** —— 织塔能做什么，以及每项功能的使用方式。
+2. **帮助文档** —— 安装步骤与常见问题的解答。
+
+如果一时找不到，点开搜索按钮输入几个关键词即可。结果按页面分组，可以直接跳到需要的段落。
+
+> 对新站点有建议？任意指南页面上都有反馈按钮，每条留言都会直达团队。
+
+## 接下来
+
+随着产品迭代，我们会持续补充指南。如果你找不到某个问题的答案，欢迎告诉我们——很可能其他人也在找。
+
+
+# 用织塔保存你的第一个网页
+
+> 从安装扩展到再次找到它，五分钟走完整个流程。
+
+用织塔保存网页只需要点几下。这篇短文会完整走一遍流程，从登录到日后翻找。
+
+## 开始之前
+
+你需要准备两样东西：
+
+- 一个织塔账号。在官网注册即可，一分钟就能完成。
+- Chrome、Edge 或 Firefox 的浏览器扩展。
+
+## 保存正在浏览的页面
+
+1. 打开一个值得留存的页面。
+2. 点击工具栏中的织塔图标。
+3. 如果需要，补一句备注，记下**为什么**保存它。
+4. 点击 **保存**。
+
+页面现在已经进入你的资料库，带有标题、来源链接和一份可读的正文副本。
+
+## 再次找到它
+
+保存过的内容都可以搜索。打开资料库，输入你记得的任意字词——标题、正文片段，或你添加的标签。结果会显示页面和你写下的备注。
+
+> 小技巧：标签是把同一项目的页面归到一起最快的方式。
+
+## 接下来可以试试
+
+- 保存前选中一段文字，只会保留这段摘录。
+- 在手机上通过系统分享面板保存。
+- 把最常打开的页面置顶到资料库顶部。
+
+就这么简单，祝收藏愉快。
+
+
+# 織塔說明中心全新上線
+
+> 更快的頁面、統一的搜尋與更清楚的指南，這次更新帶來這些變化。
+
+織塔說明中心已經整體重建。目標很簡單：讓你更快找到答案，無論是第一次安裝擴充功能，還是查詢某個具體功能。
+
+## 有哪些變化
+
+- **頁面更快。** 所有頁面皆為預先渲染，指南幾乎瞬間載入。
+- **統一搜尋。** 頂部的搜尋框現在涵蓋整個站點。
+- **三種語言。** 可透過語言切換器在繁體中文、簡體中文與英文之間切換。
+- **更清爽的版面。** 功能介紹與常見問題歸入同一套兩層導覽。
+
+## 如何瀏覽
+
+頂部導覽把站點分為兩部分：
+
+1. **功能介紹** —— 織塔能做什麼，以及每項功能的使用方式。
+2. **說明文件** —— 安裝步驟與常見問題的解答。
+
+如果一時找不到，點開搜尋按鈕輸入幾個關鍵字即可。結果依頁面分組，可以直接跳到需要的段落。
+
+> 對新站點有建議？任意指南頁面上都有回饋按鈕，每則留言都會直達團隊。
+
+## 接下來
+
+隨著產品迭代，我們會持續補充指南。如果你找不到某個問題的答案，歡迎告訴我們——很可能其他人也在找。
+
+
+# 用織塔儲存你的第一個網頁
+
+> 從安裝擴充功能到再次找到它，五分鐘走完整個流程。
+
+用織塔儲存網頁只需要點幾下。這篇短文會完整走一遍流程，從登入到日後翻找。
+
+## 開始之前
+
+你需要準備兩樣東西：
+
+- 一個織塔帳號。在官網註冊即可，一分鐘就能完成。
+- Chrome、Edge 或 Firefox 的瀏覽器擴充功能。
+
+## 儲存正在瀏覽的頁面
+
+1. 開啟一個值得留存的頁面。
+2. 點擊工具列中的織塔圖示。
+3. 如果需要，補一句備註，記下**為什麼**儲存它。
+4. 點擊 **儲存**。
+
+頁面現在已經進入你的資料庫，帶有標題、來源連結和一份可讀的正文副本。
+
+## 再次找到它
+
+儲存過的內容都可以搜尋。開啟資料庫，輸入你記得的任意字詞——標題、正文片段，或你新增的標籤。結果會顯示頁面和你寫下的備註。
+
+> 小技巧：標籤是把同一專案的頁面歸在一起最快的方式。
+
+## 接下來可以試試
+
+- 儲存前選取一段文字，只會保留這段摘錄。
+- 在手機上透過系統分享面板儲存。
+- 把最常開啟的頁面置頂到資料庫頂部。
+
+就這麼簡單，祝收藏愉快。
