@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bi as e,Di as t,Jr as n,Vr as r,pi as i,ui as a,zr as o}from"#entry";import{n as s}from"./BruMvu-y.js";var c=Object.assign(n({__name:`DocsContentLink`,props:{href:{},target:{}},setup(n){let c=n,l=o(()=>c.target||(/^(?:https?:)?\/\//i.test(c.href??``)?`_blank`:void 0));return(o,c)=>(a(),r(s,{href:n.href,target:e(l)},{default:t(()=>[i(o.$slots,`default`)]),_:3},8,[`href`,`target`]))}}),{__name:`DocsContentLink`});export{c as t};

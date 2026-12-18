@@ -1,0 +1,78 @@
+# Towerta Help Center
+
+## Overview
+
+- [Towerta Help Center](https://docs.towerta.com/raw/index.md)
+
+## Documentation Sets
+
+- [Towerta Help Center](https://docs.towerta.com/llms-full.txt)
+
+## Landing En
+
+Every page below is available as raw markdown.
+
+- [Towerta Help Center](https://docs.towerta.com/raw/en.md): Get started with Towerta, browse the feature guide and find troubleshooting help.
+
+## Docs En
+
+Every page below is available as raw markdown.
+
+- [Getting Started](https://docs.towerta.com/raw/en/features/welcome.md): Create your Towerta account and write your first note on the web app.
+- [Feature Guide](https://docs.towerta.com/raw/en/features/feature-guide.md): How to use spaces, notes, todos, contacts, account books and the open platform.
+- [Highlights](https://docs.towerta.com/raw/en/features/featured.md): Node-based organization, revision protection, space isolation and open APIs.
+- [Documentation](https://docs.towerta.com/raw/en/help/intro.md): Find Towerta guides and answers quickly.
+- [FAQ](https://docs.towerta.com/raw/en/help/faq.md): Common questions about accounts, sync, revision conflicts and data.
+
+## Landing Zh Cn
+
+Every page below is available as raw markdown.
+
+- [织塔 帮助中心](https://docs.towerta.com/raw/zh-cn.md): 快速上手织塔，浏览功能介绍，查找常见问题解答。
+
+## Docs Zh Cn
+
+Every page below is available as raw markdown.
+
+- [快速开始](https://docs.towerta.com/raw/zh-cn/features/welcome.md): 注册织塔账号，在网页版创建第一个空间与第一条笔记。
+- [功能指南](https://docs.towerta.com/raw/zh-cn/features/feature-guide.md): 空间、笔记、待办、联系人、账本与开放平台的使用说明。
+- [特色功能](https://docs.towerta.com/raw/zh-cn/features/featured.md): 节点式组织、修订保护、按空间隔离与开放接口。
+- [帮助文档](https://docs.towerta.com/raw/zh-cn/help/intro.md): 快速找到织塔的使用说明与问题解答。
+- [常见问题](https://docs.towerta.com/raw/zh-cn/help/faq.md): 账号、同步、修订冲突与数据相关的常见疑问。
+
+## Landing Zh Tw
+
+Every page below is available as raw markdown.
+
+- [織塔 幫助中心](https://docs.towerta.com/raw/zh-tw.md): 快速上手織塔，瀏覽功能介紹，尋找常見問題解答。
+
+## Docs Zh Tw
+
+Every page below is available as raw markdown.
+
+- [快速開始](https://docs.towerta.com/raw/zh-tw/features/welcome.md): 註冊織塔帳號，在網頁版建立第一個空間與第一篇筆記。
+- [功能指南](https://docs.towerta.com/raw/zh-tw/features/feature-guide.md): 空間、筆記、待辦、聯絡人、帳本與開放平台的使用說明。
+- [特色功能](https://docs.towerta.com/raw/zh-tw/features/featured.md): 節點式組織、修訂保護、按空間隔離與開放介面。
+- [幫助文檔](https://docs.towerta.com/raw/zh-tw/help/intro.md): 快速找到織塔的使用說明與問題解答。
+- [常見問題](https://docs.towerta.com/raw/zh-tw/help/faq.md): 帳號、同步、修訂衝突與資料相關的常見疑問。
+
+## Blog En
+
+Every page below is available as raw markdown.
+
+- [A fresh start for the Towerta Help Center](https://docs.towerta.com/raw/en/blog/help-center-launch.md): Faster pages, one search box and clearer guides — here is what changed in the new help center.
+- [Saving your first web page with Towerta](https://docs.towerta.com/raw/en/blog/save-your-first-page.md): From installing the extension to finding the page again — a five-minute walkthrough.
+
+## Blog Zh Cn
+
+Every page below is available as raw markdown.
+
+- [织塔帮助中心全新上线](https://docs.towerta.com/raw/zh-cn/blog/help-center-launch.md): 更快的页面、统一的搜索和更清晰的指南，这次更新带来了这些变化。
+- [用织塔保存你的第一个网页](https://docs.towerta.com/raw/zh-cn/blog/save-your-first-page.md): 从安装扩展到再次找到它，五分钟走完整个流程。
+
+## Blog Zh Tw
+
+Every page below is available as raw markdown.
+
+- [織塔說明中心全新上線](https://docs.towerta.com/raw/zh-tw/blog/help-center-launch.md): 更快的頁面、統一的搜尋與更清楚的指南，這次更新帶來這些變化。
+- [用織塔儲存你的第一個網頁](https://docs.towerta.com/raw/zh-tw/blog/save-your-first-page.md): 從安裝擴充功能到再次找到它，五分鐘走完整個流程。
