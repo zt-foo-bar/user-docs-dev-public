@@ -1,0 +1,1 @@
+import{T as e,Ur as t,ui as n}from"#entry";var r={};function i(e,r){return n(),t(`div`)}var a=Object.assign(e(r,[[`render`,i]]),{__name:`AssistantChat`});export{a as default};

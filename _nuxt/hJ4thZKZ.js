@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bi as e,D as t,Di as n,Hr as r,Jr as i,Kr as a,Vr as o,br as s,pi as c,ui as l,zr as u}from"#entry";import{t as d}from"./DCdG6DaE.js";import{t as f}from"./BW0-_GHx.js";var p=i({__name:`default`,setup(i){let p=s(),m=u(()=>p.path.split(`/`).filter(Boolean).length<=1);return(i,s)=>(l(),o(d,{class:`flex-1 min-h-auto`},{default:n(()=>[e(m)?(l(),o(t,{key:0},{default:n(()=>[a(f,{"show-navigation":!1})]),_:1})):r(``,!0),c(i.$slots,`default`)]),_:3}))}});export{p as default};

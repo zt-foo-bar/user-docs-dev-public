@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 211 570 570" width="570" height="570">
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17D0BC"/>
+      <stop offset="1" stop-color="#0FBFA9"/>
+    </linearGradient>
+    <linearGradient id="darkPill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B46C8"/>
+      <stop offset="1" stop-color="#3560E0"/>
+    </linearGradient>
+    <linearGradient id="lightPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38C6E6"/>
+      <stop offset="1" stop-color="#4A8EF5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 顶部帽檐 -->
+  <path fill="url(#teal)" d="
+    M 512 232
+    C 540 232, 560 268, 592 300
+    C 632 340, 680 362, 700 372
+    C 718 381, 716 402, 698 410
+    C 640 432, 384 432, 326 410
+    C 308 402, 306 381, 324 372
+    C 344 362, 392 340, 432 300
+    C 464 268, 484 232, 512 232
+    Z"/>
+
+  <!-- 中间蓝胶囊（深色底适配，提亮一档） -->
+  <rect x="285" y="455" width="455" height="135" rx="67" fill="url(#darkPill)"/>
+
+  <!-- 底部亮蓝胶囊 + 顶部高光 -->
+  <rect x="230" y="625" width="570" height="135" rx="67" fill="url(#lightPill)"/>
+  <path fill="#FFFFFF" opacity="0.18" d="
+    M 300 625
+    L 730 625
+    C 700 648, 620 662, 512 662
+    C 404 662, 330 648, 300 625
+    Z"/>
+</svg>
